@@ -1,0 +1,9 @@
+<!-- Added to /var/ossec/etc/rules/local_rules.xml on the Wazuh server (Kali).
+     Matches the Suricata ping alert (parent rule 86601) so it is easy to find in the dashboard. -->
+<group name="local,suricata,">
+  <rule id="100100" level="10">
+    <if_sid>86601</if_sid>
+    <field name="alert.signature">LOCAL ICMP Ping Detected</field>
+    <description>Suricata: ICMP ping detected from $(src_ip), response triggered</description>
+  </rule>
+</group>

@@ -1,0 +1,16 @@
+<!-- Added to /var/ossec/etc/ossec.conf on the Wazuh server (Kali) for the first attempt -->
+<ossec_config>
+  <command>
+    <name>block-icmp</name>
+    <executable>block-icmp.sh</executable>
+    <expect></expect>
+    <timeout_allowed>yes</timeout_allowed>
+  </command>
+
+  <active-response>
+    <command>block-icmp</command>
+    <location>local</location>
+    <rules_id>100100</rules_id>
+    <timeout>120</timeout>
+  </active-response>
+</ossec_config>

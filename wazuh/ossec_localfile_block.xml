@@ -1,0 +1,7 @@
+<!-- Added to /var/ossec/etc/ossec.conf on the Ubuntu agent so Wazuh reads Suricata's JSON log -->
+<ossec_config>
+  <localfile>
+    <log_format>json</log_format>
+    <location>/var/log/suricata/eve.json</location>
+  </localfile>
+</ossec_config>
